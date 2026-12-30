@@ -1,0 +1,10 @@
+# ビルドでできるファイル
+/build/
+/out/
+*.obj
+*.exe
+*.pdb
+*.ilk
+
+# Visual Studio の個人用の設定
+/.vs/
