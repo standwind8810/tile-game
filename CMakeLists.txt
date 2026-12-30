@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.25)
+project(tile_game LANGUAGES CXX)
+
+add_executable(tile_game src/main.cpp)
+target_compile_features(tile_game PRIVATE cxx_std_20)
